@@ -1,0 +1,102 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.13.8
+rules: []
+fingerprints:
+- hash: sha256:02ec01079a8153517a996da64c0b1455d59b38b95f465f07d09f1d1b1db8edd1
+  rule_id: EA2
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:24fa03f579edb8b2561068cb5b9a8b410798c6e76e1c4292bb75215ddbe5a2b7
+  rule_id: MP3
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:d3140067dea68ce26bdca3cd4da702c8ec95d441de4533c1799ab102bd17aacf
+  rule_id: PE3
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:a3ece56bd4fb757911d3ef2e1021ed80668494917b669dbcdb72eac07da4a6d9
+  rule_id: PE3
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:2715858c66b88cce581ab20fc0833217a84f028f83c4643ed22084f50752bfab
+  rule_id: PE3
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:297707de25bc4b44f353a1a7f2a6050a26fe3440412184667952d01635f60d36
+  rule_id: PE3
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:288ce1eac7fdeabfaceca28aa850776a43c36564321536765c2f394e3976e9ec
+  rule_id: PE3
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:9942e0e5dbd9cc2c5969348c56663eb8b6582b1f4fca69b2bf44f3a950792e29
+  rule_id: SSRF1
+  file: references/hardening-patterns.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:64f469c9a602d0fbe66c1ae5e6d477adece53ca4692b6b7cf610c040a35ab3c5
+  rule_id: YR4
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:8715f71175743b2dffcf433844215b4024b2c9413094c9c4421137487d0a506c
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:7d3e130f7806493e705fed76876f453456eb82345c396889d87e9aaf851325dd
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:fe8d978d5dd3024c577798895640d092dcb3cd24d061eecb8c3957b32d99c321
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:766da6cdfc603fc185e968f7ea9c4cd92e44c96af5fd5531a60893bae35af74d
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:7d37d49557e10f4d83b4b6044210ed02e392c752785c9f7a15c7cb510536812e
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:82c386a26ac0c4782140685767680e3f54f2929ca6ff7424821d4ced0e37d0ff
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:30e2b489eff565983ecbb7bb48902f3d78a8c9ebc9e712a4541a5b875cd78dbe
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:fe525f1367a139b07a19a92943e43abee7871e9d7aa4f11cd370d01f17f6b486
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:0ca6309221891ecc0cf7b7256443335047537fd5ec37535b8bf23cfd9fd12e5a
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:737e8f90a8d37f22a506c7cf6476d00b721e16c931be7fbd178631009f60030f
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:867b95e58ac1f4c282297ae8e1161381dd6d15893c1d60ed304eafde9a71e545
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:d45645b61f7f5205dd0a75ae62fe95100883c9c0fe7c4a0c0b757bdb8a63c8c0
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:43016cb1e961a3a213fae2f25664acaf43ad947e4e58ea96793f4482a57d907a
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:e164b519c7ce3055250930e5067f8988fd9ce57b2d081cd6aa43c1fd29cd96cb
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:e16aeff23b885de533106a0bf86e60904e8f46372f06c0b26b78c8bc34644f27
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
