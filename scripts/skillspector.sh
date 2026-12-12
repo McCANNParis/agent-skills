@@ -11,15 +11,22 @@ mode=$1
 shift
 case $mode in check | baseline) ;; *) usage ;; esac
 
-root=$(git rev-parse --show-toplevel)
+root=$(cd "$(git rev-parse --show-toplevel)" && pwd -P)
+parents=()
+for dir in "$@"; do
+  abs=$(cd "$dir" && pwd -P)
+  case $abs in
+    "$root"/*) parents+=("${abs#"$root"/}") ;;
+    *) echo "$dir is outside the repository" >&2; exit 2 ;;
+  esac
+done
 cd "$root"
 baselines=.skillspector
 mkdir -p "$baselines"
 failed=()
 count=0
 
-for parent in "$@"; do
-  parent=${parent%/}
+for parent in "${parents[@]}"; do
   for skill in "$parent"/*/; do
     skill=${skill%/}
     [ -f "$skill/SKILL.md" ] || continue
@@ -45,7 +52,7 @@ for parent in "$@"; do
   done
 done
 
-[ "$count" -gt 0 ] || { echo "no skills found under: $*" >&2; exit 1; }
+[ "$count" -gt 0 ] || { echo "no skills found under: ${parents[*]}" >&2; exit 1; }
 if [ ${#failed[@]} -gt 0 ]; then
   echo "SkillSpector found new findings in: ${failed[*]}" >&2
   exit 1
