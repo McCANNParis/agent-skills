@@ -1,0 +1,38 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.13.8
+rules: []
+fingerprints:
+- hash: sha256:c2043f23aef5b09418c0f2bdc8c1f4898d37c95ae137bf4e760b85615c6db20f
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:485731ac9574d5070a8377eb33fd0a00ac5390bdf8f6f3b488913104b5025c6e
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:96fbd0cdd7827b25f30187a15884c6982edcf7353b1917186d684f80f7b4a217
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:a5e0d37107a3da3edbd76ebcff9581aac00182cc17544f423f715b39c8eb307f
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:3ecf6d785223af96435c69b761c71eb59f610b3b4ed1cd2050b3e9d219f72473
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:17bfc27a460da87bd3dbdda655b986646915a99587f1c615d7e7382e38697163
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:8ba2bc7846418b704fc0d1581fd3dd18d4d7187a455fcb4649220a2e388f77aa
+  rule_id: RP1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:89792de4c86c0e898c1b188deea446861c5af8d4654a28c8b5b4399bdd3eee6b
+  rule_id: PE3
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added

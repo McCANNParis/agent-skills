@@ -72,6 +72,17 @@ Before proposing a change, search the [skill-change rejection ledger](evals/skil
 
 If a skill or description change is rejected based on eval results, add one row to the ledger with the date, affected skill, concise attempted change, before-to-after rank-1 score, and rejected PR link and outcome. Land that ledger-only update separately on the default branch; do not leave it only on the rejected proposal branch, where closing or force-pushing the proposal could discard the record.
 
+## Security Scan
+
+CI scans every skill with [SkillSpector](https://github.com/NVIDIA/SkillSpector) in static mode, without an LLM or API key. A finding that is not in that skill's baseline under `.skillspector/` fails the check. To run it locally:
+
+```bash
+pip install skillspector==2.13.8
+scripts/skillspector.sh check skills
+```
+
+If a new finding is a false positive, such as a skill that documents a dangerous command rather than running it, regenerate the baselines with `scripts/skillspector.sh baseline skills` and say in the PR which finding you accepted and why.
+
 ## Adding a Host Guide
 
 The README install section lists only hosts a maintainer has installed and run the current release on. Every other host gets one line in [docs/other-hosts.md](docs/other-hosts.md): the host name and its install command. No dedicated setup page, vendor links, logos, emoji, or screenshots.
